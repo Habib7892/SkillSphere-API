@@ -20,10 +20,6 @@ app.get("/api/users", (req, res) => {
   res.status(200).json(users);
 });
 
-app.get("/status", (req, res) => {
-  res.send("App is live");
-});
-
 // Route with injected middleware
 app.post("/api/users", validateUser, (req, res) => {
   const newUser = {
